@@ -13,7 +13,7 @@
     </a>
 </div>
 <div align="center">
-    <a href="https://mariusvanzundert.nl">Personal website</a> ·
+    <a href="https://mariusvanzundert.nl">Background &amp; work</a> ·
     <a href="https://cerberos.dev">Cerberos</a>
     <br/>
     <img src="https://komarev.com/ghpvc/?username=Mvzundert&style=flat-square&color=blue" alt="Profile views"/>
