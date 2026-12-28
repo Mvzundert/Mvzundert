@@ -1,60 +1,48 @@
 <div id="header" align="center">
    <h1>
-    hey there
+    Hi, I'm Marius
     <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
   </h1>
 </div>
 <div id="badges" align="center">
-    <a href="https://www.linkedin.com/in/marius-van-zundert-34620513">
+    <a href="https://www.linkedin.com/in/marius-van-zundert">
         <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
     </a>
     <a href="https://twitter.com/Marske1984">
         <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
     </a>
 </div>
-<div id="linkedin" align="center">
-    <img src="https://komarev.com/ghpvc/?username=Mvzundert&style=flat-square&color=blue" alt=""/>
+<div align="center">
+    <a href="https://mariusvanzundert.nl">Personal website</a> ·
+    <a href="https://cerberos.dev">Cerberos</a>
+    <br/>
+    <img src="https://komarev.com/ghpvc/?username=Mvzundert&style=flat-square&color=blue" alt="Profile views"/>
 </div>
 
 ---
 
-### :man_technologist: About Me :
+### About me
 
-I am a Developer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from the Netherlands.
+I'm a software developer and co-founder of [Cerberos](https://cerberos.dev), where we build custom software and help organizations strengthen their security. I'm based in the Netherlands.
 
-:telescope: I'm working as a Developer and Ethical Hacker at my own company <a href="https://www.cerberos.dev" target="_blank">Cerberos</href>
-
-:seedling: Exploring Technical Cotent creation and new Languages.
-
-:zap: In my free time, I make music and other weird stuff.
+I'm exploring technical content creation and new languages. In my free time, I make music and other weird stuff.
 
 ---
 
-### :hammer_and_wrench: Languages and Tools :
+### Languages and tools
 
-<p align="center">
-  <div id="technologies" align="left">
-    :zap: Technologies I am proficient with.
-  </div>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,docker,neovim,raspberrypi" />
-  </a>
-</p>
+**Technologies**
 
-<p align="center">
-  <div id="languages" align="left">
-    :zap: Languages I am proficient with.
-  </div>
+<div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,rust,lua,go,python,zig" />
+    <img src="https://skillicons.dev/icons?i=git,github,docker,neovim,raspberrypi" alt="Git, GitHub, Docker, Neovim, and Raspberry Pi"/>
   </a>
-</p>
+</div>
 
-<p align="center">
-   <div id="frameworks" align="left">
-      :zap: Frameworks I am proficient with.
-   </div>
+**Languages**
+
+<div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=laravel,symfony,tailwind" />
+    <img src="https://skillicons.dev/icons?i=php,rust,lua,go,python" alt="PHP, Rust, Lua, Go, and Python"/>
   </a>
-</p>
+</div>
