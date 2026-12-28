@@ -29,6 +29,15 @@ I'm exploring technical content creation and new languages. In my free time, I m
 
 ---
 
+### Selected work
+
+- **[crb-dock](https://github.com/cerberos-dev/crb-dock)** — Cerberos team project: a Docker-based development environment.
+- **[wiki-search](https://github.com/Mvzundert/wiki-search)** — A Go terminal app for searching and reading wiki articles.
+- **[nvim-starter](https://github.com/Mvzundert/nvim-starter)** — A documented Neovim starter configuration.
+- **[dotfiles](https://github.com/Mvzundert/dotfiles)** — My cross-platform configs and setup scripts.
+
+---
+
 ### Languages and tools
 
 **Technologies**
